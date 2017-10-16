@@ -6,4 +6,4 @@ Welcome to the combinatorics-genealogy wiki!
 
 
 
-[skorowidz:1]: ./wiki/organization_of_work  "git-flow (AVH Edition) projekt"
+[skorowidz:1]: ./organization_of_work  "git-flow (AVH Edition) projekt"
