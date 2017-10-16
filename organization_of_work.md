@@ -1557,7 +1557,7 @@ Istnieje też jakaś inna opcja zakańczania wydania(release) ale nie rozumiem p
 
 # **[POWRÓT DO WPRWADZENIA][skorowidz:0]** 
 
-[skorowidz:0]: ./Home.md 
+[skorowidz:0]: ./Home
 
 [obrazek:1]: ./Images/git_environment.png  "Środowisko Gita"
 [obrazek:2]: ./Images/git_working_space.png  "Moja organizacja pracy z Gitem (1)"
